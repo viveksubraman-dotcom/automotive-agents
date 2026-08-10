@@ -1,0 +1,4 @@
+credit_bracket,payments_billed,overdue_payments,overdue_pct
+1. Prime (750+),1443,0,0.0
+2. Near Prime (660-749),1503,0,0.0
+3. Subprime (<660),1040,142,13.65

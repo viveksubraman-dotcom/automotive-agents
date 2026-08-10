@@ -1,0 +1,3 @@
+shipment_id,part_id,supplier_name,country,temp_c,customs_status,delay_hrs,agent_id,intervention_time,action_taken
+SHIP-0045,PART-001,Volt Storage Corp,USA,28.5,DELAYED,72,AGT-03,2025-10-12 14:32:05,Placed emergency order with supplier SUPP-IONIC (Germany) for equivalent units of PART-001. Generated re-routed shipment SHIP-0046 via DHL-EXPRESS-GERMANY to bypass Detroit line-halt risk.
+SHIP-0046,PART-001,Ionic Technologies GmbH,Germany,14.8,CLEARED,0,AGT-03,2025-10-12 14:32:05,Placed emergency order with supplier SUPP-IONIC (Germany) for equivalent units of PART-001. Generated re-routed shipment SHIP-0046 via DHL-EXPRESS-GERMANY to bypass Detroit line-halt risk.

@@ -1,0 +1,657 @@
+{
+  "domain": "Automotive NPD",
+  "persona_orchestration": {
+    "strategy_skill": "@apqc-industry-framework (McKinsey MECE Trees & Math Ready Reckoner)",
+    "persona_team_skill": "@industrial-prototype-personas (PM, Solutions Architect, Full-Stack Eng)",
+    "ux_design_skill": "@industrial-ux-ai (Sr. UX, Jr. UX, UX Quality Auditor)",
+    "architecture_skill": "@google-agentic-stack-sops (GE App ADK & BQ Property Graph)"
+  },
+  "agents_generated_count": 50,
+  "synthetic_enterprise_data": {
+    "record_count": 20,
+    "synthetic_records": [
+      {
+        "vin": "1G1Y72D40R511000",
+        "vehicle_trim": "EV Platinum Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "Denso Corp",
+        "dfmea_rpn": 128,
+        "unit_cost_usd": 917.81,
+        "warranty_claims_count": 3,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511001",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "Hydraulic Valve #3",
+        "supplier_name": "ZF Friedrichshafen",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 1823.35,
+        "warranty_claims_count": 6,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511002",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "Steering Rack Assembly",
+        "supplier_name": "Magna Int",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 1837.85,
+        "warranty_claims_count": 10,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511003",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "Hydraulic Valve #3",
+        "supplier_name": "Denso Corp",
+        "dfmea_rpn": 128,
+        "unit_cost_usd": 1292.92,
+        "warranty_claims_count": 10,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511004",
+        "vehicle_trim": "EV Platinum Trim",
+        "bom_part": "Hydraulic Valve #3",
+        "supplier_name": "ZF Friedrichshafen",
+        "dfmea_rpn": 48,
+        "unit_cost_usd": 1666.19,
+        "warranty_claims_count": 2,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511005",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "Hydraulic Valve #3",
+        "supplier_name": "Bosch Mobility",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 1666.59,
+        "warranty_claims_count": 11,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511006",
+        "vehicle_trim": "EV Platinum Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "ZF Friedrichshafen",
+        "dfmea_rpn": 128,
+        "unit_cost_usd": 2344.19,
+        "warranty_claims_count": 12,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511007",
+        "vehicle_trim": "Standard ICE Trim",
+        "bom_part": "ECU Firmware v2.1",
+        "supplier_name": "Bosch Mobility",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 1345.81,
+        "warranty_claims_count": 7,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511008",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "Steering Rack Assembly",
+        "supplier_name": "Denso Corp",
+        "dfmea_rpn": 48,
+        "unit_cost_usd": 2154.89,
+        "warranty_claims_count": 11,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511009",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "Magna Int",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 2719.76,
+        "warranty_claims_count": 6,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511010",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "ZF Friedrichshafen",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 858.11,
+        "warranty_claims_count": 12,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511011",
+        "vehicle_trim": "Standard ICE Trim",
+        "bom_part": "Steering Rack Assembly",
+        "supplier_name": "ZF Friedrichshafen",
+        "dfmea_rpn": 48,
+        "unit_cost_usd": 2956.47,
+        "warranty_claims_count": 15,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511012",
+        "vehicle_trim": "Standard ICE Trim",
+        "bom_part": "ECU Firmware v2.1",
+        "supplier_name": "Continental AG",
+        "dfmea_rpn": 160,
+        "unit_cost_usd": 1069.06,
+        "warranty_claims_count": 2,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511013",
+        "vehicle_trim": "EV Platinum Trim",
+        "bom_part": "ECU Firmware v2.1",
+        "supplier_name": "Bosch Mobility",
+        "dfmea_rpn": 48,
+        "unit_cost_usd": 1445.55,
+        "warranty_claims_count": 2,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511014",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "ECU Firmware v2.1",
+        "supplier_name": "Denso Corp",
+        "dfmea_rpn": 160,
+        "unit_cost_usd": 1670.35,
+        "warranty_claims_count": 13,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511015",
+        "vehicle_trim": "Hybrid Sport Trim",
+        "bom_part": "ECU Firmware v2.1",
+        "supplier_name": "Bosch Mobility",
+        "dfmea_rpn": 72,
+        "unit_cost_usd": 1594.73,
+        "warranty_claims_count": 3,
+        "supplier_fault": false
+      },
+      {
+        "vin": "1G1Y72D40R511016",
+        "vehicle_trim": "Standard ICE Trim",
+        "bom_part": "ECU Firmware v2.1",
+        "supplier_name": "Magna Int",
+        "dfmea_rpn": 160,
+        "unit_cost_usd": 2526.68,
+        "warranty_claims_count": 6,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511017",
+        "vehicle_trim": "EV Platinum Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "ZF Friedrichshafen",
+        "dfmea_rpn": 160,
+        "unit_cost_usd": 3180.52,
+        "warranty_claims_count": 13,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511018",
+        "vehicle_trim": "EV Platinum Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "Bosch Mobility",
+        "dfmea_rpn": 128,
+        "unit_cost_usd": 2087.66,
+        "warranty_claims_count": 3,
+        "supplier_fault": true
+      },
+      {
+        "vin": "1G1Y72D40R511019",
+        "vehicle_trim": "Standard ICE Trim",
+        "bom_part": "EV Battery Module 400V",
+        "supplier_name": "Denso Corp",
+        "dfmea_rpn": 160,
+        "unit_cost_usd": 1392.27,
+        "warranty_claims_count": 8,
+        "supplier_fault": true
+      }
+    ]
+  },
+  "bigquery_property_graph": {
+    "bq_sql_query": "SELECT * FROM GRAPH_TABLE(\n  `automotive_graph.enterprise_network`\n  MATCH (vin:VehicleVIN) -[a:ASSEMBLED_AT]-> (plant:Plant)\n        -[c:CONTAINS_PART]-> (part:BOMPart)\n        -[s:SUPPLIED_BY]-> (supplier:Supplier)\n  WHERE part.dfmea_rpn > 120\n  COLUMNS (vin.vin, part.bom_part, supplier.supplier_name, part.dfmea_rpn)\n);",
+    "cytoscape_graph": {
+      "nodes": [
+        {
+          "data": {
+            "id": "plant_01",
+            "label": "Assembly Plant #4 (Detroit)",
+            "type": "Plant"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511000",
+            "label": "VIN: 1G1Y72D40R511000",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_0",
+            "label": "EV Battery Module 400V",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_0",
+            "label": "Denso Corp",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511001",
+            "label": "VIN: 1G1Y72D40R511001",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_1",
+            "label": "Hydraulic Valve #3",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_1",
+            "label": "ZF Friedrichshafen",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511002",
+            "label": "VIN: 1G1Y72D40R511002",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_2",
+            "label": "Steering Rack Assembly",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_2",
+            "label": "Magna Int",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511003",
+            "label": "VIN: 1G1Y72D40R511003",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_3",
+            "label": "Hydraulic Valve #3",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_3",
+            "label": "Denso Corp",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511004",
+            "label": "VIN: 1G1Y72D40R511004",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_4",
+            "label": "Hydraulic Valve #3",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_4",
+            "label": "ZF Friedrichshafen",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511005",
+            "label": "VIN: 1G1Y72D40R511005",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_5",
+            "label": "Hydraulic Valve #3",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_5",
+            "label": "Bosch Mobility",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511006",
+            "label": "VIN: 1G1Y72D40R511006",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_6",
+            "label": "EV Battery Module 400V",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_6",
+            "label": "ZF Friedrichshafen",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511007",
+            "label": "VIN: 1G1Y72D40R511007",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_7",
+            "label": "ECU Firmware v2.1",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_7",
+            "label": "Bosch Mobility",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511008",
+            "label": "VIN: 1G1Y72D40R511008",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_8",
+            "label": "Steering Rack Assembly",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_8",
+            "label": "Denso Corp",
+            "type": "Supplier"
+          }
+        },
+        {
+          "data": {
+            "id": "1G1Y72D40R511009",
+            "label": "VIN: 1G1Y72D40R511009",
+            "type": "VehicleVIN"
+          }
+        },
+        {
+          "data": {
+            "id": "part_9",
+            "label": "EV Battery Module 400V",
+            "type": "BOMPart"
+          }
+        },
+        {
+          "data": {
+            "id": "supp_9",
+            "label": "Magna Int",
+            "type": "Supplier"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "data": {
+            "source": "1G1Y72D40R511000",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511000",
+            "target": "part_0",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_0",
+            "target": "supp_0",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511001",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511001",
+            "target": "part_1",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_1",
+            "target": "supp_1",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511002",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511002",
+            "target": "part_2",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_2",
+            "target": "supp_2",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511003",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511003",
+            "target": "part_3",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_3",
+            "target": "supp_3",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511004",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511004",
+            "target": "part_4",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_4",
+            "target": "supp_4",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511005",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511005",
+            "target": "part_5",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_5",
+            "target": "supp_5",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511006",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511006",
+            "target": "part_6",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_6",
+            "target": "supp_6",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511007",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511007",
+            "target": "part_7",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_7",
+            "target": "supp_7",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511008",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511008",
+            "target": "part_8",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_8",
+            "target": "supp_8",
+            "label": "SUPPLIED_BY"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511009",
+            "target": "plant_01",
+            "label": "ASSEMBLED_AT"
+          }
+        },
+        {
+          "data": {
+            "source": "1G1Y72D40R511009",
+            "target": "part_9",
+            "label": "CONTAINS_PART"
+          }
+        },
+        {
+          "data": {
+            "source": "part_9",
+            "target": "supp_9",
+            "label": "SUPPLIED_BY"
+          }
+        }
+      ]
+    }
+  },
+  "mcp_ux_design_system": {
+    "canvas": "#161618 (Pure Matte Slate)",
+    "card": "#222226 (Pure Flat Card)",
+    "anti_gloss_rule": "STRICTLY_ENFORCED_ZERO_GLOSS",
+    "mcp_schema": "ui://enterprise/automotive/view"
+  }
+}

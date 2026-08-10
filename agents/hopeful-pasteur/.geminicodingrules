@@ -1,0 +1,23 @@
+# IDE Workspace Agentic Rules (Google-First Stack & Enterprise Framework)
+
+## 1. Domain & Strategy Standards (Layer 1)
+- Always map operational tasks to APQC PCF v7.4 process classification codes (e.g. APQC 2.1.2.3, 6.4.1.2).
+- Apply McKinsey MECE Issue Trees for root-cause analysis across the 7 CEO sectors (Automotive, Mining, Discrete Mfg, Supply Chain, Oil & Gas, Renewables, Utilities).
+- Use operational math ready reckoner formulas ($W = \lambda W_q$, Weibull distribution, $C_{pk}$, Dijkstra, SAIDI/SAIFI).
+
+## 2. Architecture & Backend Standards (Layer 2)
+- Target deployment on Google Enterprise (GE) App using Google Antigravity / Vertex ADK Python agents.
+- Format multi-tier enterprise topology as BigQuery Property Graphs (`GRAPH_TABLE`).
+
+## 3. UI/UX & Design System Standards (Layer 3)
+- Enforce Pure Ultra-Matte Dark Aesthetics: Canvas `#161618`, Card `#222226`, Elevated `#2c2c30`.
+- STRICTLY BAN GLOSS: ❌ No glassmorphism glare, ❌ No plastic specular highlights, ❌ No 3D metallic reflections.
+- Render UI payloads using MCP UX App Protocol (`ui://` scheme) for inline GE App display.
+
+## 4. Quality, Security & Peer Critique (Layer 4)
+- Run mandatory peer critique: UX Quality Auditor (`APQC 12.0.1.1`) and Architecture Auditor (`APQC 12.0.1.2`).
+- Enforce OWASP security guardrails, DLP tokenization checks, and WCAG AAA accessibility standards.
+
+## 5. Token Optimization Rules
+- Delegate routine research, log reading, and file scanning to `flash_lite` or `flash` models.
+- Reserve `pro` / `inherit` for complex multi-file architectural planning and heavy refactoring.

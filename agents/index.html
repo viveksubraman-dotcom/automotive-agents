@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industrial Cockpit - WTG-084 Thermal Runaway</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=JetBrains+Mono:wght@400;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow">
+    <div class="glow-pulse"></div>
+  </div>
+
+  <div class="cockpit-container">
+    <!-- Header Row -->
+    <header class="cockpit-header">
+      <div class="header-main">
+        <h1 class="machine-id">WTG-084</h1>
+        <span class="sector-id">SECTOR_OFFSHORE_NORTH_A</span>
+      </div>
+      <div class="connection-status">
+        <span class="status-pulse"></span>
+        <span class="connection-text">STITCH CANVAS STATUS: IN-SYNC | TELEMETRY PORT: 8080</span>
+      </div>
+    </header>
+
+    <!-- Main Bento Grid -->
+    <div class="bento-grid">
+      <!-- Panel A: Telemetry Cockpit (Left) -->
+      <section class="bento-panel panel-telemetry">
+        <h2 class="panel-title">TELEMETRY COCKPIT</h2>
+        
+        <!-- Live Status Card -->
+        <div id="status-card" class="status-card state-normal">
+          <div class="status-icon-container">
+            <span id="status-icon" class="status-icon">✓</span>
+          </div>
+          <div class="status-text-container">
+            <span class="status-label">SYSTEM STATE</span>
+            <h3 id="status-text" class="status-value">NORMAL</h3>
+          </div>
+        </div>
+
+        <!-- Metric Block 1 (Speed) -->
+        <div class="metric-block">
+          <div class="metric-info">
+            <span class="metric-name">Rotor Velocity</span>
+            <span id="rpm-value" class="metric-value">1800.0 RPM</span>
+          </div>
+          <div class="meter-bar">
+            <div id="rpm-fill" class="meter-fill fill-normal" style="width: 60%"></div>
+          </div>
+        </div>
+
+        <!-- Metric Block 2 (Viscosity) -->
+        <div class="metric-block">
+          <div class="metric-info">
+            <span class="metric-name">Lube Viscosity</span>
+            <span id="viscosity-value" class="metric-value">85.0%</span>
+          </div>
+          <div class="meter-bar">
+            <div id="viscosity-fill" class="meter-fill fill-normal" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <!-- Progressive Disclosure Section -->
+        <details class="details-accordion">
+          <summary class="details-summary">COLLAPSIBLE SYSTEM PARAMETERS</summary>
+          <div class="details-content">
+            <table class="telemetry-table">
+              <tr>
+                <td>Moment of Inertia</td>
+                <td>12.5 kg·m²</td>
+              </tr>
+              <tr>
+                <td>Ambient Temperature</td>
+                <td>22.0 °C</td>
+              </tr>
+              <tr>
+                <td>Cooling Coefficient</td>
+                <td>0.005 k_cool</td>
+              </tr>
+              <tr>
+                <td>Euler Integration Step</td>
+                <td>0.10s (dt)</td>
+              </tr>
+            </table>
+          </div>
+        </details>
+      </section>
+
+      <!-- Panel B: Thermodynamic Model (Center) -->
+      <section class="bento-panel panel-physics">
+        <h2 class="panel-title">THERMODYNAMIC MODEL</h2>
+        
+        <!-- Temperature Dial Gauge -->
+        <div class="gauge-container">
+          <svg class="temperature-gauge" viewBox="0 0 120 120">
+            <circle class="gauge-bg" cx="60" cy="60" r="50" />
+            <circle id="gauge-fill" class="gauge-fill-stroke normal" cx="60" cy="60" r="50" stroke-dasharray="314.15" stroke-dashoffset="157" />
+            <text id="gauge-text" class="gauge-text" x="60" y="65">65.0°C</text>
+          </svg>
+        </div>
+
+        <!-- Live Trend Area -->
+        <div class="chart-container">
+          <div class="chart-header">
+            <span class="chart-title">Bearing Temperature Trend (Live dt)</span>
+            <span id="temp-trend-val" class="trend-value normal">65.0°C</span>
+          </div>
+          <div class="chart-visual">
+            <div id="chart-bars-container" class="chart-bars-grid">
+              <!-- Live-generated vertical histogram bars -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel C: Mitigation & CoT (Right) -->
+      <section class="bento-panel panel-controls">
+        <h2 class="panel-title">MITIGATION CONTROL</h2>
+        
+        <!-- Hold-To-Confirm Interaction Container -->
+        <div class="action-container">
+          <div class="action-header">
+            <span class="action-step-num">ACTION_REQUIRED</span>
+            <span class="action-instruction">Hold button for 2 seconds to initiate remote lubricant bypass loop.</span>
+          </div>
+
+          <div class="confirm-button-wrapper">
+            <svg class="hold-progress-svg" viewBox="0 0 200 200">
+              <circle class="progress-bg" cx="100" cy="100" r="85" />
+              <circle id="hold-progress-fill" class="progress-fill" cx="100" cy="100" r="85" stroke-dasharray="534" stroke-dashoffset="534" />
+            </svg>
+            <button id="hold-confirm-btn" class="hold-confirm-button disabled-state" disabled>
+              <span id="btn-text" class="btn-text">LOCK_ACTIVE</span>
+              <span id="btn-subtext" class="btn-subtext">NORMAL PARAMETERS</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Agent Feedback -->
+        <div class="agent-log-container">
+          <div class="log-header">
+            <span>&gt;&gt; AGENT COGNITIVE FEED</span>
+            <span class="blink-cursor">_</span>
+          </div>
+          <div id="agent-cot" class="log-content">
+            Observation: Rotor thermodynamics are stable at 1800 RPM. Temperature is balanced within dissipation limits. No action recommended.
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Interactive Journey Flow Visualization -->
+    <footer class="visual-diagram">
+      <div class="visual-header">Operational Journey: WTG-084 THERMAL RUNAWAY | IN-SYNC</div>
+      <div class="flow-grid">
+        <!-- Node 1: Ingestion -->
+        <div id="flow-node-1" class="flow-node active-step">
+          <div>
+            <div class="flow-node-step">01_ANOMALY_DETECTION</div>
+            <div class="flow-node-label">[WTG-084 Ingestion]</div>
+          </div>
+          <div>
+            <div id="flow-detail-1" class="flow-node-detail">Normal Operation</div>
+            <span id="flow-badge-1" class="flow-badge badge-success">IN-LIMITS</span>
+          </div>
+        </div>
+
+        <!-- Node 2: Progressive Analysis -->
+        <div id="flow-node-2" class="flow-node">
+          <div>
+            <div class="flow-node-step">02_PROGRESSIVE_ANALYSIS</div>
+            <div class="flow-node-label">[Thermodynamic Model]</div>
+          </div>
+          <div>
+            <div id="flow-detail-2" class="flow-node-detail">Uncalculated</div>
+            <span id="flow-badge-2" class="flow-badge">PENDING</span>
+          </div>
+        </div>
+
+        <!-- Node 3: Accessible Resolution -->
+        <div id="flow-node-3" class="flow-node">
+          <div>
+            <div class="flow-node-step">03_ACCESSIBLE_RESOLUTION</div>
+            <div class="flow-node-label">[Bypass Flushing]</div>
+          </div>
+          <div>
+            <div id="flow-detail-3" class="flow-node-detail">Safety Lock Active</div>
+            <span id="flow-badge-3" class="flow-badge">LOCKED</span>
+          </div>
+        </div>
+      </div>
+      <div class="interactive-panel-controls">
+        <button id="sim-speedup-btn" class="interactive-sim-btn btn-danger">Simulate Oil Degradation (Speed Up failure)</button>
+        <button id="sim-reset-btn" class="interactive-sim-btn btn-secondary">Reset Simulator</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
